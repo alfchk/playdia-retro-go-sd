@@ -1,0 +1,7 @@
+build/
+*.o
+*.chd
+*.chd.map
+*.cue
+*.bin
+__pycache__/
